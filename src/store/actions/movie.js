@@ -3,8 +3,7 @@ import api from '../../util/api';
 import delay from '../../util/delay';
 import { NotificationManager } from 'react-notifications';
 
-// const baseUrl = "http://127.0.0.1:3000/api";
-const baseUrl = "https://checkdc-movie.herokuapp.com/api";
+const baseUrl = process.env.REACT_APP_API_BASE_URL || "https://checkdc-movie.herokuapp.com/api";
 
 
 export const fetchMovies = (query) => {
