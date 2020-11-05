@@ -1,3 +1,28 @@
+# Movies Search
+
+A React front end for searching a movies API, with autocomplete
+suggestions, year filtering, paginated results and per-movie comments.
+State is managed with Redux and redux-thunk.
+
+## Configuration
+
+The API base URL is read from `REACT_APP_API_BASE_URL`. Copy
+`.env.example` to `.env` and adjust it if you are running the backend
+locally:
+
+```bash
+cp .env.example .env
+```
+
+## Quick start
+
+```bash
+npm install
+npm start   # http://localhost:3000
+```
+
+---
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
